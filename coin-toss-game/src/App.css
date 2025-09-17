@@ -1,0 +1,82 @@
+/* Base styles */
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Responsive container */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+/* Responsive text */
+.heading {
+  font-size: 2rem;
+  text-align: center;
+  color: #a35200;
+  margin-bottom: 8px;
+}
+
+.description {
+  font-size: 1.25rem;
+  text-align: center;
+  color: #334155;
+  margin-bottom: 16px;
+}
+
+/* Responsive button */
+.button {
+  background-color: #ffda6f;
+  color: #a35200;
+  font-family: 'Roboto', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  cursor: pointer;
+  margin: 16px auto;
+  display: block;
+}
+
+/* Responsive counts container */
+.counts-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.count {
+  font-size: 1rem;
+  color: #475569;
+  font-weight: 500;
+}
+
+/* Media queries for larger screens */
+@media (min-width: 768px) {
+  .heading {
+    font-size: 3rem;
+  }
+  .description {
+    font-size: 1.5rem;
+  }
+  .button {
+    font-size: 1.25rem;
+    padding: 16px 32px;
+  }
+  .counts-container {
+    gap: 32px;
+  }
+  .count {
+    font-size: 1.25rem;
+  }
+}
